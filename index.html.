@@ -1,0 +1,171 @@
+`html
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Світ малювання</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7fb;
+    color: #49364d;
+}
+header {
+    background: linear-gradient(135deg, #b987d8, #e8b9df);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 19px;
+}
+nav {
+    background: #f0d9f3;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+    color: #684477;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #b15dbd;
+}
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+h2 {
+    color: #a16db5;
+    font-size: 30px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    max-width: 750px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px #e9d8ed;
+    line-height: 1.7;
+}
+.types {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.type {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px #e9d8ed;
+}
+.type span {
+    font-size: 42px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.gallery img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+footer {
+    background: #b987d8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+    .gallery img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🎨 Світ малювання</h1>
+    <p>Відкрий у собі справжнього художника!</p>
+</header>
+
+<nav>
+    <a href="#home">Головна</a>
+    <a href="#about">Про малювання</a>
+    <a href="#types">Види малювання</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contacts">Контакти</a>
+</nav>
+
+<section id="home">
+    <h2>Ласкаво просимо!</h2>
+    <div class="card">
+        <p>Ласкаво просимо до чарівного світу творчості та натхнення!</p>
+        <p>Тут ти зможеш дізнатися більше про малювання, мистецтво та різні художні техніки.</p>
+    </div>
+</section>
+
+<section id="about">
+    <h2>Про малювання</h2>
+    <div class="card">
+        <p>Малювання — це мистецтво створення зображень за допомогою фарб, олівців та інших матеріалів.</p>
+        <p>Воно допомагає розвивати фантазію, уяву та творчі здібності.</p>
+        <p>Кожен малюнок особливий, адже в ньому є частинка душі художника.</p>
+    </div>
+</section>
+
+<section id="types">
+    <h2>Види малювання</h2>
+    <div class="types">
+        <div class="type">
+            <span>🖌️</span>
+            <h3>Малювання фарбами</h3>
+            <p>Створення яскравих картин за допомогою фарб.</p>
+        </div>
+        <div class="type">
+            <span>✏️</span>
+            <h3>Малювання олівцями</h3>
+            <p>Створення малюнків простими та кольоровими олівцями.</p>
+        </div>
+        <div class="type">
+            <span>💻</span>
+            <h3>Цифрове мистецтво</h3>
+            <p>Малювання за допомогою комп'ютера або планшета.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Галерея мистецтва</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Художні матеріали">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Малювання">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Мистецтво">
+    </div>
+</section>
